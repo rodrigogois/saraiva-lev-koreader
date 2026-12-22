@@ -5,6 +5,10 @@ Allwinner A13), keep the stock reader as a fallback, and get a dimmer minimum fr
 Everything here was done on one real device, with backups, over ADB, without opening the case.
 
 > ## Read this first
+>
+> **Fork note:** KOReader also ran on one "Lev" **without light** (`4S`).
+> Read the [4S report](docs/LEV-4S.md) first: it is a single device, at your own risk.
+> 
 > **This repository is published as-is, for information.** I am not a maintainer and do **not**
 > plan to be one: no support, no updates, no answers to issues or pull requests (Issues and
 > Discussions are turned off, and the repository may be archived). If you want to improve it,
@@ -41,7 +45,8 @@ cannot open CBZ files and has weak zoom. This project:
 |---|---|
 | Device | Saraiva **Lev com luz** (serial characters 8-9 = `4F`, SKU `CYBOY4F-SA`) |
 | Firmware | Boo Reader **6.3**, boot[7] rootfs[18], **build 2643**, Linux 3.0.8+ armv7l, 256 MB RAM, NAND |
-| Not supported | Saraiva "Lev" without light (`4S`), Muse/Odyssey/Ocean, other builds. **Do not try.** |
+| One report only | Saraiva "Lev" without light (`4S`): see [docs/LEV-4S.md](docs/LEV-4S.md). Skip all light steps. |
+| Not supported | Muse/Odyssey/Ocean, other builds. **Do not try.** |
 
 The firmware is Saraiva-specific; public Bookeen firmwares (2326, 2350, 2536...) are **not** valid
 for it. [`scripts/preflight.sh`](scripts/preflight.sh) checks all of this on your device, read-only,
